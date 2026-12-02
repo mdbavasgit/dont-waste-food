@@ -1,0 +1,14 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Django
+.env
+db.sqlite3
+
+# React
+frontend/node_modules/
+
+# Git backup
+frontend/.git-backup/
