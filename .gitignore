@@ -12,3 +12,5 @@ frontend/node_modules/
 
 # Git backup
 frontend/.git-backup/
+
+.env
