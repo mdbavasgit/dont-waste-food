@@ -6,7 +6,7 @@ import {
 } from 'lucide-react'
 import './App.css'
 
-const API_URL = 'http://127.0.0.1:8000/api/donations/'
+const API_URL = 'https://dont-waste-food.onrender.com/api/donations/';
 
 const EMPTY_FORM = {
   food_name: '',
