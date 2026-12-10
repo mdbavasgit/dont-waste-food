@@ -5,7 +5,11 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 # Security
 SECRET_KEY = "django-insecure-foodshare-development-key-change-later"
 DEBUG = True
-ALLOWED_HOSTS = ["127.0.0.1", "localhost"]
+ALLOWED_HOSTS = [
+    "localhost",
+    "127.0.0.1",
+    "dont-waste-food.onrender.com",
+]
 
 # Applications
 INSTALLED_APPS = [
